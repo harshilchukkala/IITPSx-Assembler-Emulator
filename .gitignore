@@ -1,0 +1,14 @@
+# Compiled binaries (build with make)
+asm
+emu
+*.out
+
+# Assembler output (regenerate with make test)
+*.o
+*.lst
+
+# Python cache
+__pycache__/
+
+# Scratch files
+max.asm

@@ -1,0 +1,27 @@
+Assemble output
+
+
+labels
+
+arr : 11
+result : 14
+Program assembled.
+=== Run output ===
+halted after 10 steps
+A = 14 ,B = 60 ,PC = 11 ,SP = 0
+memory after execution:
+0000 00000B00
+0001 00000004
+0002 00000B00
+0003 00000104
+0004 00000006
+0005 00000B00
+0006 00000204
+0007 00000006
+0008 00000E00
+0009 00000005
+000A 00000012
+000B 0000000A
+000C 00000014
+000D 0000001E
+000E 0000003C *
